@@ -1,0 +1,99 @@
+{
+  "site_kurulum": "2027-01-02T16:26:32.193648+00:00",
+  "yayin_origin": "2027-01-02T16:00:00Z",
+  "yayin_uretim": "2027-01-02T16:21:37.736254+00:00",
+  "commit": "0c7b2aa6c7eab4c855f486fcb2b4c207097e4304",
+  "calisma_agaci": "clean",
+  "katalog": {
+    "son_olay": "2027-01-02 15:53:09+00:00",
+    "yas_saat": 0.55
+  },
+  "tazelik": {
+    "uretim_zamani": "2027-01-02T16:21:37.736254+00:00",
+    "sonraki_beklenen": "2027-01-02T19:21:37.736254+00:00",
+    "yayin_araligi_saat": 3,
+    "bayatlik_esigi_saat": 7,
+    "kural": "üretim zamanı FİİLÎ zamandır, planlanan değil. Bu yayın, üretiminden BAYATLIK EŞİĞİ kadar süre sonra 'güncel değil' sayılır ve arayüz uyarır."
+  },
+  "urun_kapisi": {
+    "model": "ETAS",
+    "gozlenen": 252,
+    "beklenen": 231.50356983581392,
+    "oran": 1.0885361300420657,
+    "gecti": true,
+    "band": [
+      0.8,
+      1.25
+    ],
+    "gerekce": "bandın içinde",
+    "olcum_kunyesi": {
+      "donem": "2021-01-01 .. 2024-12-20",
+      "pencere_gun": 7,
+      "hedef_mw": 4.5,
+      "tablo": "etas_analytic_weekly",
+      "olcum_tarihi": "2026-08-26"
+    }
+  },
+  "min_times_normal": 2.0,
+  "model_kunyesi": {
+    "method": "analytic-branching",
+    "etas_params_sha256": "35958f30919b5e6ab7340baf05be24aae941dda95de831d3a23decfc8d843027",
+    "catalog_sha256": "cb7df0795c578100fe27a5233bfe741c43a54707a5a0e3cb1bd9de5b1dd1c5b0",
+    "catalog_last_event": "2027-01-02 15:53:09+00:00",
+    "branching_nominal": 0.8209,
+    "branching_effective": 0.8125,
+    "commit": "0c7b2aa6c7eab4c855f486fcb2b4c207097e4304",
+    "worktree": "clean",
+    "randomness": "none in the branching computation; the ETAS state EM step is SEEDED from the origin date"
+  },
+  "uyari_metni": "Bu bir OLASILIK tahminidir, kesin deprem tahmini değildir. Belirli bir tarih, yer ve büyüklükte deprem olacağını öngörmez ve bilimsel olarak böyle bir öngörü mümkün değildir. Verilen değerler, belirtilen zaman penceresinde ilgili hücrede eşik büyüklüğün üzerinde deprem olma olasılığıdır. Yöntem ve sınırlılıklar: metodoloji.html",
+  "yayin_adresi": "https://depremrapor.com",
+  "vaka_sayisi": 59,
+  "korumalar": [
+    "kirli ağaç",
+    "katalog tazeliği",
+    "katalog monotonluğu",
+    "kalibre parametreler",
+    "ürün kapısı",
+    "yayın kapsamı",
+    "şema",
+    "dil",
+    "hücre sayısı bandı",
+    "kart-tahmin tutarlılığı"
+  ],
+  "dosyalar": {
+    "hucre_yer_adlari.json": {
+      "sha256": "acf43eb20393c642f7b02a51942a5c3f7395628b3847e97cf9998a11c0dc9e1f",
+      "bayt": 264362
+    },
+    "forecast_1d_m45.geojson": {
+      "sha256": "79703ce5eb7ea0c6d770852ef170ac4812eabcd051ed3892319085e36c121596",
+      "bayt": 33121
+    },
+    "forecast_7d_m45.geojson": {
+      "sha256": "f208500bf6c01a8b2a85b37feae9962ae41b8d326e0370d9471b107d5171d15f",
+      "bayt": 39430
+    },
+    "forecast_30d_m45.geojson": {
+      "sha256": "cc4ebbe1bb3ad62a0e0b4fce5d7cda8c246ed07f791bc819f0edaf2f32cb82d8",
+      "bayt": 47852
+    },
+    "bolge_kartlari.json": {
+      "sha256": "1cf4e01d5cbfcd4dbf007833a962e974200648b254b2c046b07810bb619d4ac7",
+      "bayt": 3795
+    },
+    "son_depremler.json": {
+      "sha256": "34ff1bae9773f172fee7ac3ab8c1f90cca925a4695966f4c976dc09ec945b469",
+      "bayt": 5988
+    },
+    "tahmin_kaydi.json": {
+      "sha256": "ddae07f3b72fcce3642bf448c14f14045ded88b85cf017f10a928202bdf91dd1",
+      "bayt": 4878
+    },
+    "manifest.json": {
+      "sha256": "a076ad445f4acbbd12521c4a4737c568ba6422ab9259c613c68192b84d509084",
+      "bayt": 3888
+    }
+  },
+  "ilke": "Sitede görünen her sayının bu dosyalarda bir karşılığı vardır; dosyalar indirilebilir ve sha256'ları buradadır."
+}
